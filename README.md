@@ -19,6 +19,8 @@ ENCOR introduces a trust-minimized system where:
 
 ---
 
+## [Detailed Doc](https://docs.fileverse.io/document/cg2CpdPDXzkRdfkCmrHtQ6)
+
 ## 🔥 Features
 - 🎯 Create and join goal-based challenges  
 - 💰 Stake-based participation and rewards  
